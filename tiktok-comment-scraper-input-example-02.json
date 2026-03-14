@@ -1,0 +1,15 @@
+{
+  "includeAuthorInfo": true,
+  "includeReplies": false,
+  "includeVideoInfo": false,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  },
+  "videoUrls": [
+    "https://www.tiktok.com/@aaron.vankampen/video/7481695035033980190",
+    "https://www.tiktok.com/@aaron.vankampen/video/7546661132002413854"
+  ],
+  "maxComments": 100,
+  "maxRepliesPerComment": 50,
+  "sort": "top"
+}
